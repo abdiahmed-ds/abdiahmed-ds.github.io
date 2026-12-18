@@ -2211,3 +2211,57 @@ kbd {
     flex-wrap: wrap !important;
   }
 }
+/* ==========================================
+   WARMER GOLD FINISH — subtle extra warmth
+   ========================================== */
+:root {
+  --brown-950: #120E07;
+  --brown-900: #1C160A;
+  --brown-850: #261D0E;
+  --brown-800: #30230F;
+  --brown-700: #413018;
+  --brown-600: #58401F;
+
+  --terra-500: #DDB354;
+  --terra-400: #E8C36F;
+  --terra-300: #F3DFA8;
+  --terra-dim: rgba(221, 179, 84, 0.17);
+  --terra-glow: rgba(221, 179, 84, 0.40);
+  --terra-line: rgba(221, 179, 84, 0.38);
+
+  --gold-500: #EBCB7B;
+  --gold-400: #F3DFA8;
+  --gold-300: #FAEFD0;
+  --gold-dim: rgba(235, 203, 123, 0.17);
+  --gold-glow: rgba(235, 203, 123, 0.38);
+  --gold-line: rgba(235, 203, 123, 0.38);
+
+  --copper-500: #A77A32;
+  --copper-400: #BD9143;
+  --copper-dim: rgba(167, 122, 50, 0.21);
+  --copper-line: rgba(167, 122, 50, 0.40);
+
+  --surface: rgba(48, 36, 17, 0.86);
+  --surface-2: rgba(65, 48, 22, 0.91);
+  --grad-signature: linear-gradient(120deg, #BD9143 0%, #DDB354 52%, #F3DFA8 100%);
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 12% 20%, rgba(167, 122, 50, 0.27), transparent 39%),
+    radial-gradient(ellipse at 86% 76%, rgba(221, 179, 84, 0.16), transparent 43%),
+    radial-gradient(ellipse at 52% 48%, rgba(120, 82, 27, 0.10), transparent 55%),
+    var(--brown-900);
+}
+
+.ambient-1 { opacity: 0.60; }
+.ambient-2 { opacity: 0.49; }
+.ambient-3 { opacity: 0.36; }
+
+.code-window {
+  border-color: rgba(235, 203, 123, 0.30);
+  box-shadow:
+    0 30px 80px -30px rgba(0, 0, 0, 0.72),
+    0 0 0 1px rgba(221, 179, 84, 0.22),
+    0 0 68px -18px rgba(221, 179, 84, 0.24);
+}
