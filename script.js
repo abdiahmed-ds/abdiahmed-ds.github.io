@@ -74,6 +74,7 @@
               <div class="project-tags">
                 ${tagsHtml}
               </div>
+              ${p.liveUrl ? `<a href="${p.liveUrl}" target="_blank" rel="noopener" class="project-link" style="margin-right: 24px">Open live app</a>` : ''}
               ${p.url ? `
               <a href="${p.url}" target="_blank" rel="noopener" class="project-link">
                 View on GitHub
