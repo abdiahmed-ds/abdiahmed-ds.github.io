@@ -1,3 +1,4 @@
+window.PORTFOLIO_DATA = {
   /* ---------- PROJECTS ---------- */
   projects: [
     {
@@ -12,8 +13,10 @@
         "Data Analysis"
       ],
       url: "https://github.com/abdiahmed-ds/agricultural-yield-system",
+      liveUrl: "https://agroinsight-ke.streamlit.app/",
       featured: true,
       year: "2026",
       chart: "bar"
     }
-  ],
+  ]
+};
